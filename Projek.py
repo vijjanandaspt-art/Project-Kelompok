@@ -1,3 +1,5 @@
+hasilPanen = []
+jumlah  = 0
 def tampilUtama():
     print("="*25)
     print("Selamat Datang")
@@ -5,18 +7,19 @@ def tampilUtama():
     print("\nBy Arduino Boi")
     print("="*25)
 
-def tambahData():
+tampilUtama()
+
+banyak = int(input("Masukkan berapa banyak petani = "))
+
+for i in range(banyak):
     nama = input("Masukkan nama anda = ")
-    if not nama:
-         print("Nama tidak boleh kosong")
-         return
-    banyak = int(input("Masukkan berapa banyak tipe tanaman = "))
-    for i in range(1,banyak+1,1):
-            tanaman = input("Masukkan tanaman ke%i = "%i+1)
-            berat = int(input("Masukkan berat tanaman ke%i (dalam kg)= "%i+1))
-            hasilPanen = []
-            hasilPanen.append([nama,tanaman,berat])
+    jumlah = int(input("Masukkan jumlah tanaman yang anda panen = "))
+    if jumlah != 0:
+        for i in range(jumlah):
+            tanaman = input(f"Masukkan tanaman ke-{i+1} = ")
+            berat = int(input(f"Masukkan berat tanaman ke-{i+1} (dalam kg) = "))
+            hasilPanen.append([nama, tanaman, berat])
 
-print(tambahData())
-
-
+print("\nData Hasil Panen:")
+for data in hasilPanen:
+    print(data)
