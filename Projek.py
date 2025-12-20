@@ -24,6 +24,7 @@ tambahData()
 print("="*20,"Data Hasil Panen","="*20)
 for data in hasilPanen:
     totalPetani = len(hasilPanen)
+    print(totalPetani)
     print(f"Nama = {data[0]} | Tanaman = {data[1]} | Berat = {data[2]}kg")
 
 
