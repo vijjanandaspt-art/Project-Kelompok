@@ -1,11 +1,12 @@
 hasilPanen = []
 jumlah  = 0
 def tampilUtama():
-    print("="*25)
+    print("="*40)
     print("Selamat Datang")
     print("Program Pencatatan Hasil Panen")
+    print("Powered By doa Ibu")
     print("\nBy Arduino Boi")
-    print("="*25)
+    print("="*40)
 
 tampilUtama()
 def tambahData():
@@ -20,10 +21,10 @@ def tambahData():
                     berat = int(input(f"Masukkan berat tanaman ke-{i+1} (dalam kg) = "))
                     hasilPanen.append([nama, tanaman, berat])
 tambahData()
-print("\nData Hasil Panen:")
+print("="*20,"Data Hasil Panen","="*20)
 for data in hasilPanen:
     totalPetani = len(hasilPanen)
-    print(f"Nama = {data[0]} Tanaman = {data[1]} Berat = {data[2]}")
+    print(f"Nama = {data[0]} | Tanaman = {data[1]} | Berat = {data[2]}kg")
 
 
 
